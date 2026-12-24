@@ -1,51 +1,49 @@
 # Fastest of the Fair: backlog
 
-Updated 2026-12-22 with 0.1.0. BC decides the order. This file is copied to the public page repo.
+Updated 2026-12-23 with 0.2.0. BC decides the order. This file is copied to the public page repo.
 
 ## Done
 
+- 0.2.0 Laps and the clock (2026-12-23). A high striker counts you down, then five laps against the clock. Lap times, a best lap, a small map and a result card. Best lap and best race saved for each speed class. Free drive in the Menu. Fair lap rules, with wrong way and missed track messages. The camera sits higher and looks down at the track, so you see more of each bend (BC, 2026-12-23).
 - 0.1.0 Drive (2026-12-22). One go-kart on the clay of Grandstand Oval at blue hour. Steer, hop, hold a drift for two sizes of boost and cut through the Mud Run. Grass and mud slow you down. Hay bales and fences turn you back onto the track. Keyboard, Xbox controller and two touch layouts. Sliders to tune the feel. The Ferris wheel start screen, the Bowlby One title, the ribbon blue menus, the kart and ribbon icon, Super Circus and River Valley Breakdown.
 - Before 0.1.0: the plan, the brief, the look and sound page and BC's picks (2026-12-21).
 
 ## Now
 
-- BC drives 0.1.0 and says how it feels. Next is 0.2.0 Laps and the clock.
+- BC races 0.2.0 and says how it feels. Next is 0.3.0 Seven rivals.
 
 ## Staged for the next release
 
-- Make the controls line on the start screen easy to read over the hay bales.
-- A controller button for Put me back.
+- Start boost: time your press just before GO.
 
 ## Asked for by BC, not built yet
 
 - A kart racer with the same camera and main mechanics as the classics, set at a county fair after the gates close (BC, 2026-12-21).
 - Eight fair folk drivers, with Bev built first (BC, 2026-12-21).
-- Races of five short laps (BC, 2026-12-21).
 
 ## The releases, in order
 
-1. 0.2.0 Laps and the clock: the start lights, five laps and a best lap to beat.
-2. 0.3.0 Seven rivals: a real race for a place.
-3. 0.4.0 The look: the drivers, the ride car karts and the dressed fairground.
-4. 0.5.0 Grab Bags: the Soda Rocket, the Splat Cone and the Cheese Wheel.
-5. 0.6.0 The sound: engines, the tin and wood effects and a horn for each driver.
-6. 0.7.0 Tickets: collect them for top speed, drop some when hit.
-7. 0.8.0 Speed classes: Junior Fair, County Fair and State Fair, plus the assists.
-8. 0.9.0 Pick your driver: eight drivers in four groups.
-9. 0.10.0 Three more prizes: the Loose Goose, the Big Plush and the Kettle Pop.
-10. 0.11.0 Comebacks: the Prize Claw, Best in Show and Ring the Bell.
-11. 0.12.0 Ghost and records: a time trial against your own best lap, stars and daily goals.
+1. 0.3.0 Seven rivals: a real race for a place.
+2. 0.4.0 The look: the drivers, the ride car karts and the dressed fairground.
+3. 0.5.0 Grab Bags: the Soda Rocket, the Splat Cone and the Cheese Wheel.
+4. 0.6.0 The sound: engines, the tin and wood effects and a horn for each driver.
+5. 0.7.0 Tickets: collect them for top speed, drop some when hit.
+6. 0.8.0 Speed classes: Junior Fair, County Fair and State Fair, plus the assists.
+7. 0.9.0 Pick your driver: eight drivers in four groups.
+8. 0.10.0 Three more prizes: the Loose Goose, the Big Plush and the Kettle Pop.
+9. 0.11.0 Comebacks: the Prize Claw, Best in Show and Ring the Bell.
+10. 0.12.0 Ghost and records: a time trial against your own best lap, stars and daily goals.
 
 ## Ideas to choose from, after BC says the track feels right
 
-12. Midway Lane: track 2, right-angle bends round the stalls and the first boost pad. BC's pick for the next track.
-13. Parking Field: wide grass sweepers and mud ruts.
-14. Barn Row: narrow aisles and the first ramp.
-15. The White Ribbon Cup: four races for points, ribbons and a podium.
-16. Moving hazards: the snack cart and the high striker mallet.
-17. A close rival in the mirror and skid marks.
-18. Tilt steering on Android.
-19. More cups, a battle arena in the show ring and two players on one screen.
+11. Midway Lane: track 2, right-angle bends round the stalls and the first boost pad. BC's pick for the next track.
+12. Parking Field: wide grass sweepers and mud ruts.
+13. Barn Row: narrow aisles and the first ramp.
+14. The White Ribbon Cup: four races for points, ribbons and a podium.
+15. Moving hazards: the snack cart and the high striker mallet.
+16. A close rival in the mirror and skid marks.
+17. Tilt steering on Android.
+18. More cups, a battle arena in the show ring and two players on one screen.
 
 ## Not planned
 
