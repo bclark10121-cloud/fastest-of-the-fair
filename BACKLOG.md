@@ -1,9 +1,10 @@
 # Fastest of the Fair: backlog
 
-Updated 2026-12-24 with 0.4.0. BC decides the order. This file is copied to the public page repo.
+Updated 2026-12-25 with 0.5.0. BC decides the order. This file is copied to the public page repo.
 
 ## Done
 
+- 0.5.0 Grab Bags (2026-12-25). Two rows of striped prize bags on the track and three items. The Soda Rocket is a strong boost that also carries you through mud. The Splat Cone waits on the clay, dropped behind or lobbed ahead. The Cheese Wheel rolls straight and bounces off the walls. Rivals use the same bags and the same odds. A hit is one spin, then two safe seconds. A well timed hop clears a cone or a wheel. New item slot, Item button, warning for a wheel from behind, five achievements and four stats.
 - 0.4.0 The look (2026-12-24). All eight drivers and their ride cars, from Bev's patched derby car to a coin ride lamb and a log flume boat. They lean, look into bends and bounce. The fairground at blue hour with neon, bulbs, tents and a crowd. New drift sparks, boost flame and dust. A new start screen. A hop costs a little speed and turns the kart a little less, so tapping Hop all the way round no longer pays. The screen takes less than half the drawing work it did.
 - 0.3.0 Seven rivals (2026-12-24). Eight karts race five laps for a place. Seven drivers who pass, make mistakes and recover. Bumps by weight, a start boost, your place on screen, rival dots on the map and a result board. Race the clock and Free drive stay in the Menu. Wins, top threes and perfect starts in Records.
 - 0.2.0 Laps and the clock (2026-12-23). A high striker counts you down, then five laps against the clock. Lap times, a best lap, a small map and a result card. Best lap and best race saved for each speed class. Free drive in the Menu. Fair lap rules, with wrong way and missed track messages. The camera sits higher and looks down at the track, so you see more of each bend (BC, 2026-12-23).
@@ -12,7 +13,7 @@ Updated 2026-12-24 with 0.4.0. BC decides the order. This file is copied to the 
 
 ## Now
 
-- BC looks at the drivers and the fairground, and says if the rivals are too fast or too slow. Next is 0.5.0 Grab Bags.
+- BC plays with the items and says if hits come too often and if the rivals are too fast or too slow. Next is 0.6.0 The sound.
 
 ## Staged for the next release
 
@@ -25,25 +26,24 @@ Updated 2026-12-24 with 0.4.0. BC decides the order. This file is copied to the 
 
 ## The releases, in order
 
-1. 0.5.0 Grab Bags: the Soda Rocket, the Splat Cone and the Cheese Wheel.
-2. 0.6.0 The sound: engines, the tin and wood effects and a horn for each driver.
-3. 0.7.0 Tickets: collect them for top speed, drop some when hit.
-4. 0.8.0 Speed classes: Junior Fair, County Fair and State Fair, plus the assists.
-5. 0.9.0 Pick your driver: eight drivers in four groups.
-6. 0.10.0 Three more prizes: the Loose Goose, the Big Plush and the Kettle Pop.
-7. 0.11.0 Comebacks: the Prize Claw, Best in Show and Ring the Bell.
-8. 0.12.0 Ghost and records: a time trial against your own best lap, stars and daily goals.
+1. 0.6.0 The sound: engines, the tin and wood effects and a horn for each driver.
+2. 0.7.0 Tickets: collect them for top speed, drop some when hit.
+3. 0.8.0 Speed classes: Junior Fair, County Fair and State Fair, plus the assists.
+4. 0.9.0 Pick your driver: eight drivers in four groups.
+5. 0.10.0 Three more prizes: the Loose Goose, the Big Plush and the Kettle Pop.
+6. 0.11.0 Comebacks: the Prize Claw, Best in Show and Ring the Bell.
+7. 0.12.0 Ghost and records: a time trial against your own best lap, stars and daily goals.
 
 ## Ideas to choose from, after BC says the track feels right
 
-9. Midway Lane: track 2, right-angle bends round the stalls and the first boost pad. BC's pick for the next track.
-10. Parking Field: wide grass sweepers and mud ruts.
-11. Barn Row: narrow aisles and the first ramp.
-12. The White Ribbon Cup: four races for points, ribbons and a podium.
-13. Moving hazards: the snack cart and the high striker mallet.
-14. A close rival in the mirror and skid marks.
-15. Tilt steering on Android.
-16. More cups, a battle arena in the show ring and two players on one screen.
+8. Midway Lane: track 2, right-angle bends round the stalls and the first boost pad. BC's pick for the next track.
+9. Parking Field: wide grass sweepers and mud ruts.
+10. Barn Row: narrow aisles and the first ramp.
+11. The White Ribbon Cup: four races for points, ribbons and a podium.
+12. Moving hazards: the snack cart and the high striker mallet.
+13. A close rival in the mirror and skid marks.
+14. Tilt steering on Android.
+15. More cups, a battle arena in the show ring and two players on one screen.
 
 ## Not planned
 
