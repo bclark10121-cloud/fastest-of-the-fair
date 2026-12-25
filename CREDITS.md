@@ -20,7 +20,8 @@ The artist does not endorse this game.
 ## Made for this game
 
 - Sound effects made in code.
-- Track, karts and start screen built in code.
+- The eight drivers and their ride cars. Pictures made with Google's Gemini image model, turned into 3D models with Meshy (made for this game, private licence), then cut, trimmed and recolored for the game with our own tool.
+- The fairground, the kart frames, the effects and the start screen built in code from this game's own parts.
 - Icon picture made with Google's Gemini image model, then cropped and sharpened. The one-color icon is drawn in code.
 
 ## Tools
